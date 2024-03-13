@@ -1,4 +1,3 @@
-# Jamf Pro Deployment Guide
 This guide covers setting up an API Role & Client in Jamf Pro, managing access tokens and adding patch management/software titles to your Jamf Pro instance.
 
 ## Creating an API Role & Client
