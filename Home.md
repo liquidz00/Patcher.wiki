@@ -19,7 +19,7 @@ Ensure you have Python 3.9 or higher, Git, and access to a Jamf Pro instance wit
 Follow the steps below to set up Patcher:
 1. Download and run the installer script
 ```shell
-curl -O https://raw.githubusercontent.com/liquidz00/Patcher/main/installer.sh && bash ./installer.sh
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/liquidz00/Patcher/main/installer.sh)"
 ```
 2. Follow the prompts to configure your Jamf Pro instance details and install dependencies. You'll set up your Jamf Pro URL, Client ID, Secret, and Bearer Token. If you do not have a bearer token readily available, the installer can generate one for you. Customize your report's header and footer, and if desired, choose a custom font. 
 
