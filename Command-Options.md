@@ -23,4 +23,21 @@ To use the `--omit` option, simply add `-o` or `--omit` to your command line. No
 python3 patcher.py --path /path/to/save --omit
 ```
 
+## Date Format
+The `--date-format` option allows users to specify the format of the date used in the header of the PDF report. This feature enables users to tailor the date presentation to their preferences or requirements, enhancing the report's readability and context understanding. 
 
+### Usage
+To use the `--date-format` option, add `-d` or `--date-format` followed by one of the predefined format names. Patcher provides several date format options to accommodate various user needs. 
+
+```bash
+python3 patcher.py --path /path/to/save --date-format "Month-Year"
+```
+
+Available format options include: 
+- **Month-Year**: Displays the date as the full month name followed by the year (e.g., January 2024)
+- **Month-Day-Year** (default): Displays the date with the full month name, day and year (e.g., January 31 2024)
+- **Year-Month-Day**: Displays the date with the year followed by the full month name and day (e.g., 2024 April 21)
+- **Day-Month-Year**: Displays the date with the day followed by the full month name and year (16 April 2024)
+- **Full**: Displays the full weekday name, followed by the full month name, day and year (Thursday September 26 2013)
+
+Ensure to select a format name exactly as listed to avoid errors. Invalid format names will result in an error, and the script will abort. These options allow for a flexible and clear presentation of dates across the generated reports, accommodating different international formats and user preferences.
