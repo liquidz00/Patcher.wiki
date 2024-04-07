@@ -23,9 +23,6 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/liquidz00/Patcher/main/i
 ```
 2. Follow the prompts to configure your Jamf Pro instance details and install dependencies. You'll set up your Jamf Pro URL, Client ID, Secret, and Bearer Token. If you do not have a bearer token readily available, the installer can generate one for you. Customize your report's header and footer, and if desired, choose a custom font. 
 
-> [!NOTE]
-> Patcher is currently at version 1.0 and installs the project directory in the `$HOME/.patcher` hidden folder. In the forthcoming release, the installation location will shift to a non-hidden directory (`$HOME/Patcher`)
-
 ### Usage
 To generate reports, run: 
 ```shell
