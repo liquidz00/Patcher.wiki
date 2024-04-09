@@ -8,7 +8,7 @@ The `--sort` option allows users to sort patch reports based upon a specified co
 To use the `--sort` option, add `-s` or `--sort` followed by the column name you want to sort the report by. Patcher will automatically handle column name conversion to match column titles in the data frame. 
 
 ```bash
-python3 patcher.py --path /path/to/save --sort "Column Name"
+python3 patcher.py --path '/path/to/save' --sort "Column Name"
 ```
 
 Ensure that the column name provided is valid and exists in the report. Invalid column names will result in an error and the script will abort. 
@@ -20,7 +20,7 @@ The `--omit` option enables users to omit software titles from the report that h
 To use the `--omit` option, simply add `-o` or `--omit` to your command line. No additional arguments are required for this option. 
 
 ```bash
-python3 patcher.py --path /path/to/save --omit
+python3 patcher.py --path '/path/to/save' --omit
 ```
 
 ## Date Format
@@ -30,7 +30,7 @@ The `--date-format` option allows users to specify the format of the date used i
 To use the `--date-format` option, add `-d` or `--date-format` followed by one of the predefined format names. Patcher provides several date format options to accommodate various user needs. 
 
 ```bash
-python3 patcher.py --path /path/to/save --date-format "Month-Year"
+python3 patcher.py --path '/path/to/save' --date-format "Month-Year"
 ```
 
 Available format options include: 
