@@ -13,13 +13,13 @@ Patcher is crafted with the needs of Mac Admins in mind, offering a streamlined 
 
 ## Getting Started
 ### Prerequisites
-Ensure you have Python 3.9 or higher, Git, and access to a Jamf Pro instance with administrator privileges. It's _highly recommended_ to create a dedicated API client for Patcher use, which requires Read Computers and Read Patch Reporting roles, along with Client ID and Secret. Refer to the [Jamf Pro Documentation](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html) for more information. 
+Ensure you have Python 3.9 or higher, Git, and access to a Jamf Pro instance with administrator privileges. It's now **required** to create a dedicated API client for Patcher use, with Read Computers and Read Patch Reporting roles. Refer to the [Jamf Pro Documentation](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/API_Roles_and_Clients.html) on API Roles and Clients for more information. 
 
 ### Installation
 Follow the steps below to set up Patcher:
 1. Download and run the installer script
 ```shell
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/liquidz00/Patcher/main/installer.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/liquidz00/Patcher/main/tools/installer.sh)"
 ```
 2. Follow the prompts to configure your Jamf Pro instance details and install dependencies. You'll set up your Jamf Pro URL, Client ID, Secret, and Bearer Token. If you do not have a bearer token readily available, the installer can generate one for you. Customize your report's header and footer, and if desired, choose a custom font. 
 
