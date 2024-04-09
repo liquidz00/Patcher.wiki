@@ -26,7 +26,7 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/liquidz00/Patcher/main/t
 ### Usage
 To generate reports, execute the specified command from the Patcher directory. By default, Patcher installs to the current users home directory `$HOME/Patcher`.  
 ```shell
-python3 patcher.py --path /path/to/output/directory [--pdf]
+python3 patcher.py --path '/path/to/output/directory' [--pdf]
 ```
 Specify the output directory with `--path` and add `--pdf` or `-f` if you wish to generate PDF reports alongside Excel files. For additional command options, see the [Command Options](https://github.com/liquidz00/patcher/wiki/Command-Options) page. 
 
