@@ -41,3 +41,14 @@ Available format options include:
 - **Full**: Displays the full weekday name, followed by the full month name, day and year (Thursday September 26 2013)
 
 Ensure to select a format name exactly as listed to avoid errors. Invalid format names will result in an error, and the script will abort. These options allow for a flexible and clear presentation of dates across the generated reports, accommodating different international formats and user preferences.
+
+## iOS
+The `--ios` or `-m` flags will append the amount of enrolled mobile devices on the latest version of iOS to the end of the data set. This option utilizes [SOFA](https://sofa.macadmins.io), which reports on iOS versions 16 & 17. This means mobile devices on versions lower than iOS 16 will not be included in the report. 
+
+### Usage
+Similar to the `--omit` option, the `--ios` option is a flag. To include iOS data information in your report, simply pass the `--ios` or `-m` arguments to Patcher. 
+
+```bash
+python3 patcher.py --path '/path/to/save' --ios
+```
+
