@@ -2,7 +2,7 @@
 Patcher allows end-users to customize the header and footer text of exported PDF files, along with the font. Follow the steps below to modify these settings to suit your needs.
 
 ### Setup
-When you first launch Patcher, a [setup assistant](needslink) will automatically create the necessary `config.ini` file and copy the required fonts to the appropriate directory. 
+When you first launch Patcher, a [setup assistant](https://github.com/liquidz00/Patcher/wiki/Setup-Assistant) will automatically create the necessary `config.ini` file and copy the required fonts to the appropriate directory. 
 
 ## Modifying the file
 Any resource Patcher interacts with can be found in the Application Support directory in the user library. Using `jappleseed` as an example, the path to the configuration file would be `'/Users/jappleseed/Library/Application Support/Patcher/config.ini'`. 
