@@ -12,6 +12,6 @@ Patcher needs to know whether it is being run for the first time. This is import
 ### Function
 The `first_run` function can be found in the `wrappers.py` [file](https://github.com/liquidz00/Patcher/blob/749eeb8ab173e32d1de51ec1dda0672bad02f04e/src/patcher/wrappers.py#L91C1-L91C31) controls this functionality. 
 > [!NOTE]
-> This function is like to change in future versions of Patcher, as we are aiming to refactor the function into a `Setup` class object. Additionally, we are working on developing `--reset` functionality into the command line tool to have the setup assistant trigger again on demand. 
+> This function is likely to change in future versions of Patcher, as we are aiming to refactor the function into a `Setup` class object. Additionally, we are working on developing `--reset` functionality into the command line tool to have the setup assistant trigger again on demand. 
 
  
