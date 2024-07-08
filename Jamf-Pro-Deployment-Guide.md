@@ -13,8 +13,11 @@ Before creating an API client, you must establish an API role with the necessary
 6. In the **Jamf Pro API Role privileges** field, type the following privileges required for use with Patcher:
     - Read Patch Management Software Titles
     - Read Patch Policies
-    - Read Patch External Source
-    - Read Patch Internal Source
+    - Read Mobile Devices
+    - Read Mobile Device Inventory Collection
+    - Read Mobile Device Applications
+    - Read API Integrations
+    - Read API Roles
     - Read Patch Management Settings
 7. Click **Save** to create the role.
 
@@ -42,7 +45,7 @@ Once your API role is ready, proceed to create an API client:
 When defining the access token lifetime, it is recommended to use longer durations such as 1 month, 3 months, or 6 months, depending on your organization's security standards. Longer durations reduce the frequency of token regeneration, thereby decreasing administrative overhead. However, ensure that the chosen duration aligns with your organization's security policies.
 
 ### Token Generation
-If longer durations for access tokens do not fit the security standards of your organization, you can use the bash script below to generate a new token periodically. For more details, reference the [Client Credentials Authorization Recipe](https://developer.jamf.com/jamf-pro/recipes/client-credentials-authorization) Jamf Developer documentation.
+If longer durations for access tokens do not fit the security standards of your organization, you can use the bash script below to generate a new token periodically. Alternatively, Patcher can now handle refreshing AccessToken's on your behalf. For more details, reference the [Client Credentials Authorization Recipe](https://developer.jamf.com/jamf-pro/recipes/client-credentials-authorization) Jamf Developer documentation.
 > [!NOTE]
 > Uncomment the last line if saving the script locally. Executing the command from the Patcher directory will automatically write the token to the `.env` file. Otherwise, manually copy and paste the token value into the `.env` file.
 ```shell
@@ -64,7 +67,7 @@ echo "$token"
 # sed -i '' "s/^TOKEN=.*/TOKEN=$new_token_value/" ".env"
 ```
 
-You can now pass the Client ID, Client Secret, and Token values when prompted by the installer script. Alternatively, you can manually add the values to the existing `.env` file in the root of the Patcher directory.
+You can now pass the Client ID, Client Secret, and Token values when prompted by the setup assistant. The Jamf URL, client ID, client secret, and access token are all saved to keychain and can be modified if necessary. 
 
 ## Adding Patch Management/Software Titles
 When utilizing the Patcher tool with Jamf Pro, it's crucial to understand that the tool exclusively pulls data from configured patch management titles. As it relies on the Jamf Pro API, patch data of software titles not available in the [Patch Management Software Titles](https://learn.jamf.com/en-US/bundle/jamf-app-catalog/page/Patch_Management_Software_Titles.html) list in Jamf App Catalog or Title Editor will not be exported. Therefore, ensure that all necessary software titles are properly configured within Jamf Pro to ensure accurate and comprehensive patch management. 
