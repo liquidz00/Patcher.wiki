@@ -12,7 +12,7 @@ Patcher is crafted with the needs of Mac Admins in mind, offering a streamlined 
 
 ## Getting Started
 ### Prerequisites
-Ensure you have Python 3.10 or higher, Git, and access to a Jamf Pro instance with administrator privileges. It is **required** to create a dedicated API client for Patcher use, with the following roles:
+Ensure you have Python 3.10 or higher, and access to a Jamf Pro instance with administrator privileges. It is **required** to create a dedicated API client for Patcher use, with the following roles:
 - Read Patch Management Software Titles
 - Read Patch Policies
 - Read Mobile Devices
