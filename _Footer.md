@@ -1,1 +1,1 @@
-**See an issue?** Please let us know by opening a [Feedback Issue](https://github.com/liquidz00/Patcher/issues/new?assignees=&labels=feedback&projects=&template=feedback.md&title=%5BFEEDBACK%5D+Your+feedback+title)
+[Documentation](https://patcher.liquidzoo.io) | [New Feature Requests](https://github.com/liquidz00/Patcher/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.md&title=%5BFEATURE%5D+Your+feature+request+title)
