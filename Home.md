@@ -1,3 +1,3 @@
 # 🚚 Documentation has moved!
 
-[Patcher Documentation](https://patcher.liquidzoo.io)
+[Patcher Documentation](https://patcher.readthedocs.io)
